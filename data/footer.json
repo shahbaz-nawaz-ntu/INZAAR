@@ -7,24 +7,16 @@
       "address": "North America, USA",
       "usefulLinks": [
         {
-          "text": "Marketplace",
-          "link": "/12-marketplace"
+          "text": "Become a Volunteer",
+          "link": "/Volunteer"
         },
         {
-          "text": "kindergarten",
-          "link": "/04-kindergarten"
+          "text": "Donate Now",
+          "link": "https://www.inzaar.org/support-us/"
         },
         {
-          "text": "University",
-          "link": "/13-university-classic"
-        },
-        {
-          "text": "Classic Lms",
-          "link": "/05-classic-lms"
-        },
-        {
-          "text": "FAQ",
-          "link": "/pages/faqs"
+          "text": "Become a Teacher",
+          "link": "#"
         }
       ],
       "ourCompany": [
@@ -33,20 +25,12 @@
           "link": "/contact"
         },
         {
-          "text": "Become Teacher",
-          "link": "/become-a-teacher"
+          "text": "About Us",
+          "link": "/about"
         },
         {
-          "text": "Blog",
-          "link": "/blog-list"
-        },
-        {
-          "text": "Instructor",
-          "link": "/elements/team"
-        },
-        {
-          "text": "Events",
-          "link": "/pages/event-list"
+          "text": "Join Courses",
+          "link": "/course-masonry"
         }
       ],
       "socialLink": [
@@ -78,24 +62,16 @@
       "address": "North America, USA",
       "usefulLinks": [
         {
-          "text": "Marketplace",
-          "link": "/12-marketplace"
+          "text": "Become a Volunteer",
+          "link": "/Volunteer"
         },
         {
-          "text": "kindergarten",
-          "link": "/04-kindergarten"
+          "text": "Donate Now",
+          "link": "https://www.inzaar.org/support-us/"
         },
         {
-          "text": "University",
-          "link": "/13-university-classic"
-        },
-        {
-          "text": "Classic Lms",
-          "link": "/05-classic-lms"
-        },
-        {
-          "text": "FAQ",
-          "link": "/pages/faqs"
+          "text": "Become a Teacher",
+          "link": "#"
         }
       ],
       "ourCompany": [
@@ -104,20 +80,12 @@
           "link": "/contact"
         },
         {
-          "text": "Become Teacher",
-          "link": "/become-a-teacher"
+          "text": "About Us",
+          "link": "/about"
         },
         {
-          "text": "Blog",
-          "link": "/blog-list"
-        },
-        {
-          "text": "Instructor",
-          "link": "/elements/team"
-        },
-        {
-          "text": "Events",
-          "link": "/pages/event-list"
+          "text": "Join Courses",
+          "link": "/course-masonry"
         }
       ],
       "socialLink": [

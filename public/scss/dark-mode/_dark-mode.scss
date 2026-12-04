@@ -830,6 +830,7 @@
     .rbt-address {
         background: var(--color-bodyest);
         box-shadow: var(--dark-shadow-3);
+        border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
     .rbt-address .inner p a {
@@ -3740,5 +3741,85 @@
     .service-select {
         background-color: transparent;
         border-color: var(--dark-color-border);
+    }
+
+    // Fix Bootstrap light/white utility classes & custom pastel cards in dark mode
+    .bg-light {
+        background-color: var(--color-darker) !important;
+        color: var(--color-white);
+    }
+
+    .bg-light.rounded.shadow-sm,
+    .bg-light .bg-light.rounded {
+        background-color: var(--color-bodyest) !important;
+        border: 1px solid var(--dark-color-border);
+    }
+
+    .bg-white:not(.rbt-badge-3):not(.lang-select-trigger) {
+        background-color: var(--color-bodyest) !important;
+        color: var(--color-white);
+    }
+
+    .backgroundwhite {
+        background: var(--color-bodyest) !important;
+        color: var(--color-white);
+    }
+
+    .text-dark {
+        color: var(--color-white) !important;
+    }
+
+    .text-muted,
+    .text-secondary {
+        color: var(--color-white-dark) !important;
+    }
+
+    .border {
+        border-color: var(--dark-color-border) !important;
+    }
+
+    .dimension-btn {
+        background: rgba(114, 94, 235, 0.15) !important;
+    }
+
+    .b-green {
+        background-color: rgba(16, 185, 129, 0.14) !important;
+        border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    .c-pink {
+        background-color: rgba(244, 63, 94, 0.14) !important;
+        border: 1px solid rgba(244, 63, 94, 0.25);
+    }
+
+    .d-pink {
+        background-color: rgba(236, 72, 153, 0.14) !important;
+        border: 1px solid rgba(236, 72, 153, 0.25);
+    }
+
+    .e-purple {
+        background-color: rgba(168, 85, 247, 0.14) !important;
+        border: 1px solid rgba(168, 85, 247, 0.25);
+    }
+
+    .bg-warning.bg-opacity-25 {
+        background-color: rgba(245, 158, 11, 0.14) !important;
+        border: 1px solid rgba(245, 158, 11, 0.25);
+    }
+
+    .gradient1-background {
+        background: linear-gradient(135deg, rgba(114, 94, 235, 0.16), rgba(180, 102, 231, 0.12)) !important;
+    }
+
+    .page-list li,
+    .page-list li div,
+    .page-list li i,
+    .page-list li.active {
+        color: var(--color-white-off) !important;
+    }
+
+    .section-title .subtitle.bg-secondary-opacity {
+        background: rgba(168, 85, 247, 0.2) !important;
+        color: #e9d5ff !important;
     }
 }

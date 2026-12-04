@@ -26,10 +26,7 @@ const CopyRight = () => {
                   <Link href="/privacy-policy">Privacy policy</Link>
                 </li>
                 <li>
-                  <Link href="/subscription">Subscription</Link>
-                </li>
-                <li>
-                  <Link href="/login">Login & Register</Link>
+                  <Link href="/app/signup">Login & Register</Link>
                 </li>
               </ul>
             </div>

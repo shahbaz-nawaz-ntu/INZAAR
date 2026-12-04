@@ -3,8 +3,10 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import sal from "sal.js";
+import { useAppContext } from "@/context/Context";
 
 const CourseCardTwo = ({ course = [], loading = false }) => {
+  const { isLightTheme } = useAppContext();
   const [visibleCount, setVisibleCount] = useState(6);
 
   // Reset pagination to 6 whenever filtered courses change
@@ -40,9 +42,9 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
               style={{
                 borderRadius: "14px",
                 overflow: "hidden",
-                border: "1px solid #eef2f6",
-                background: "#ffffff",
-                boxShadow: "0 6px 20px rgba(0, 0, 0, 0.04)",
+                border: isLightTheme ? "1px solid #eef2f6" : "1px solid var(--dark-color-border)",
+                background: isLightTheme ? "#ffffff" : "var(--color-bodyest)",
+                boxShadow: isLightTheme ? "0 6px 20px rgba(0, 0, 0, 0.04)" : "0 6px 20px rgba(0, 0, 0, 0.25)",
               }}
             >
               {/* Skeleton Thumbnail at top */}
@@ -50,7 +52,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                 style={{
                   height: "220px",
                   width: "100%",
-                  background: "#f1f5f9",
+                  background: isLightTheme ? "#f1f5f9" : "rgba(255, 255, 255, 0.08)",
                 }}
                 className="animate-pulse"
               />
@@ -63,7 +65,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   style={{
                     height: "14px",
                     width: "35%",
-                    background: "#f1f5f9",
+                    background: isLightTheme ? "#f1f5f9" : "rgba(255, 255, 255, 0.08)",
                     borderRadius: "4px",
                   }}
                   className="animate-pulse"
@@ -72,7 +74,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   style={{
                     height: "22px",
                     width: "80%",
-                    background: "#f1f5f9",
+                    background: isLightTheme ? "#f1f5f9" : "rgba(255, 255, 255, 0.08)",
                     borderRadius: "4px",
                   }}
                   className="animate-pulse"
@@ -81,7 +83,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   style={{
                     height: "14px",
                     width: "50%",
-                    background: "#f1f5f9",
+                    background: isLightTheme ? "#f1f5f9" : "rgba(255, 255, 255, 0.08)",
                     borderRadius: "4px",
                   }}
                   className="animate-pulse"
@@ -90,7 +92,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   style={{
                     height: "40px",
                     width: "100%",
-                    background: "#f1f5f9",
+                    background: isLightTheme ? "#f1f5f9" : "rgba(255, 255, 255, 0.08)",
                     borderRadius: "4px",
                     marginTop: "auto",
                   }}
@@ -141,9 +143,9 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
               style={{
                 borderRadius: "14px",
                 overflow: "hidden",
-                background: "#ffffff",
-                boxShadow: "0 6px 24px rgba(0, 0, 0, 0.06)",
-                border: "1px solid #eef2f6",
+                background: isLightTheme ? "#ffffff" : "var(--color-bodyest)",
+                boxShadow: isLightTheme ? "0 6px 24px rgba(0, 0, 0, 0.06)" : "0 6px 24px rgba(0, 0, 0, 0.25)",
+                border: isLightTheme ? "1px solid #eef2f6" : "1px solid var(--dark-color-border)",
                 transition: "transform 0.3s ease, box-shadow 0.3s ease",
               }}
             >
@@ -155,7 +157,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   height: "220px",
                   overflow: "hidden",
                   position: "relative",
-                  backgroundColor: "#f8fafc",
+                  backgroundColor: isLightTheme ? "#f8fafc" : "var(--color-darker)",
                 }}
               >
                 <Link
@@ -190,7 +192,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                     style={{
                       fontSize: "12px",
                       fontWeight: "700",
-                      color: "#9333ea",
+                      color: isLightTheme ? "#9333ea" : "#c084fc",
                       textTransform: "uppercase",
                       letterSpacing: "0.5px",
                     }}
@@ -211,7 +213,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   <Link
                     href={`/course-details/${courseId}`}
                     style={{
-                      color: "#1e293b",
+                      color: isLightTheme ? "#1e293b" : "#ffffff",
                       textDecoration: "none",
                       display: "-webkit-box",
                       WebkitLineClamp: 2,
@@ -225,13 +227,13 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
 
                 <div
                   className="lesson-number mb-2"
-                  style={{ fontSize: "13px", color: "#64748b", fontWeight: "500" }}
+                  style={{ fontSize: "13px", color: isLightTheme ? "#64748b" : "var(--color-white-dark)", fontWeight: "500" }}
                 >
-                  <i className="feather-book-open me-1" style={{ color: "#9333ea" }}></i>
+                  <i className="feather-book-open me-1" style={{ color: isLightTheme ? "#9333ea" : "#c084fc" }}></i>
                   {lectureCount} {lectureCount === 1 ? "lecture" : "lectures"}
                   {timeSpent && (
                     <span className="lesson-time ms-2">
-                      <i className="feather-clock me-1 ms-1" style={{ color: "#9333ea" }}></i>
+                      <i className="feather-clock me-1 ms-1" style={{ color: isLightTheme ? "#9333ea" : "#c084fc" }}></i>
                       ({timeSpent})
                     </span>
                   )}
@@ -242,7 +244,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                   style={{
                     fontSize: "13px",
                     lineHeight: "1.6",
-                    color: "#64748b",
+                    color: isLightTheme ? "#64748b" : "var(--color-white-dark)",
                     display: "-webkit-box",
                     WebkitLineClamp: 3,
                     WebkitBoxOrient: "vertical",
@@ -256,21 +258,21 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                 <div
                   className="rbt-card-bottom d-flex align-items-center justify-content-between pt-3 mt-auto"
                   style={{
-                    borderTop: "1px solid #f1f5f9",
+                    borderTop: isLightTheme ? "1px solid #f1f5f9" : "1px solid var(--dark-color-border)",
                   }}
                 >
                   {startDateFormatted ? (
                     <span
                       style={{
                         fontSize: "12px",
-                        color: "#64748b",
+                        color: isLightTheme ? "#64748b" : "var(--color-white-dark)",
                         fontWeight: "600",
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "5px",
                       }}
                     >
-                      <i className="feather-calendar" style={{ color: "#9333ea" }}></i> Starts: {startDateFormatted}
+                      <i className="feather-calendar" style={{ color: isLightTheme ? "#9333ea" : "#c084fc" }}></i> Starts: {startDateFormatted}
                     </span>
                   ) : (
                     <span />
@@ -281,19 +283,19 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                     style={{
                       fontSize: "12.5px",
                       fontWeight: "700",
-                      color: "#1e293b",
+                      color: isLightTheme ? "#1e293b" : "#ffffff",
                       textDecoration: "none",
                       padding: "3px 8px",
                       borderRadius: "6px",
-                      backgroundColor: "#fffbeb",
-                      border: "1px solid #fde68a",
+                      backgroundColor: isLightTheme ? "#fffbeb" : "rgba(245, 158, 11, 0.14)",
+                      border: isLightTheme ? "1px solid #fde68a" : "1px solid rgba(245, 158, 11, 0.3)",
                       transition: "all 0.2s ease",
                     }}
                     title="View Course Reviews"
                   >
                     <i className="fa fa-star" style={{ color: "#f59e0b", fontSize: "12px" }}></i>
-                    <span style={{ color: "#78350f", fontWeight: "700" }}>{displayRating.toFixed(1)}</span>
-                    <span style={{ fontSize: "11px", color: "#92400e", fontWeight: "600" }}>
+                    <span style={{ color: isLightTheme ? "#78350f" : "#fcd34d", fontWeight: "700" }}>{displayRating.toFixed(1)}</span>
+                    <span style={{ fontSize: "11px", color: isLightTheme ? "#92400e" : "#fde68a", fontWeight: "600" }}>
                       ({reviewCount})
                     </span>
                   </Link>
@@ -322,7 +324,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
               style={{
                 flex: 1,
                 height: "1px",
-                background: "linear-gradient(90deg, transparent, #cbd5e1)",
+                background: isLightTheme ? "linear-gradient(90deg, transparent, #cbd5e1)" : "linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15))",
               }}
             />
 
@@ -331,10 +333,10 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
               type="button"
               onClick={() => setVisibleCount((prev) => prev + 3)}
               style={{
-                background: "#ffffff",
-                border: "1px solid #e2e8f0",
+                background: isLightTheme ? "#ffffff" : "var(--color-bodyest)",
+                border: isLightTheme ? "1px solid #e2e8f0" : "1px solid var(--dark-color-border)",
                 cursor: "pointer",
-                color: "#9333ea",
+                color: isLightTheme ? "#9333ea" : "#c084fc",
                 fontWeight: "600",
                 fontSize: "14px",
                 display: "inline-flex",
@@ -354,9 +356,9 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
                 e.currentTarget.style.transform = "translateY(-1px)";
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = "#9333ea";
-                e.currentTarget.style.background = "#ffffff";
-                e.currentTarget.style.borderColor = "#e2e8f0";
+                e.currentTarget.style.color = isLightTheme ? "#9333ea" : "#c084fc";
+                e.currentTarget.style.background = isLightTheme ? "#ffffff" : "var(--color-bodyest)";
+                e.currentTarget.style.borderColor = isLightTheme ? "#e2e8f0" : "var(--dark-color-border)";
                 e.currentTarget.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.04)";
                 e.currentTarget.style.transform = "translateY(0)";
               }}
@@ -370,7 +372,7 @@ const CourseCardTwo = ({ course = [], loading = false }) => {
               style={{
                 flex: 1,
                 height: "1px",
-                background: "linear-gradient(90deg, #cbd5e1, transparent)",
+                background: isLightTheme ? "linear-gradient(90deg, #cbd5e1, transparent)" : "linear-gradient(90deg, rgba(255, 255, 255, 0.15), transparent)",
               }}
             />
           </div>

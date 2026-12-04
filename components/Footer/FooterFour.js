@@ -74,7 +74,7 @@ const FooterFour = () => {
 
                   <SingleFooter
                     classOne="col-lg-2 col-md-6 col-sm-6 col-12"
-                    title="Useful Links"
+                    title="Support Us"
                     footerType={footer.usefulLinks}
                   />
 

@@ -8,8 +8,8 @@ export default function VolunteerPage() {
       <div className="container">
         <div className="row g-4 py-5">
           {/* Header Card */}
-          <div className="col-md-4 d-flex p-4">
-            <div className="bg-light p-4 rounded ">
+          <div className="col-md-4 d-flex">
+            <div className="bg-light p-5 rounded shadow-sm w-100 h-100">
               <h3>Be a Part of Our Mission</h3>
               <p className="fs-5 fw-semibold text-dark mb-3">
                 Volunteer with us in Dawah activities:

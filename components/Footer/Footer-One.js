@@ -127,7 +127,7 @@ const FooterOne = ({ isBox, bgColor, newsletterBorder, islamic }) => {
 
                   <SingleFooter
                     classOne="col-lg-2 col-md-6 col-sm-6 col-12 mt--30"
-                    title="Useful Links"
+                    title="Support Us"
                     footerType={footer.usefulLinks}
                   />
                   <SingleFooter
