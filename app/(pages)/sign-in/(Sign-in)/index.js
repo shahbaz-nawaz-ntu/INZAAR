@@ -44,7 +44,7 @@ export default function Signin() {
     try {
       const response = await axios.post(
         "https://api-bea6zuy77q-uc.a.run.app/api/auth/login",
-        { email, password },
+        { email: email.trim().toLowerCase(), password },
         { withCredentials: true }
       );
 
@@ -95,7 +95,7 @@ export default function Signin() {
                   className="form-control"
                   placeholder="Email"
                   value={email}
-                  onChange={(e) => setEmail(e.target.value)}
+                  onChange={(e) => setEmail(e.target.value.toLowerCase())}
                   required
                 />
               </div>

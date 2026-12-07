@@ -98,9 +98,13 @@ export default function MultiStepSignup() {
     if (!validateStep2()) return;
 
     try {
+      const payload = {
+        ...formData,
+        email: formData.email.trim().toLowerCase(),
+      };
       const response = await axios.post(
         "https://api-bea6zuy77q-uc.a.run.app/api/auth/register",
-        formData,
+        payload,
         { withCredentials: true }
       );
       alert("Registration successful");
@@ -121,9 +125,10 @@ export default function MultiStepSignup() {
 
   const handleChange = (e) => {
     const { id, value } = e.target;
+    const nextValue = id === "email" ? value.toLowerCase() : value;
 
     // Always update form data
-    setFormData((prev) => ({ ...prev, [id]: value }));
+    setFormData((prev) => ({ ...prev, [id]: nextValue }));
 
     // Reset the error by default
     setErrors((prev) => ({ ...prev, [id]: "" }));

@@ -19,7 +19,7 @@ export default function Forgot() {
 
     try {
       const response = await axios.post("https://api-bea6zuy77q-uc.a.run.app/api/auth/forgot-password", {
-        email,
+        email: email.trim().toLowerCase(),
       },
       {
         withCredentials: true,
@@ -67,7 +67,7 @@ export default function Forgot() {
                 id="email"
                 placeholder="Enter your email address"
                 value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                onChange={(e) => setEmail(e.target.value.toLowerCase())}
                 required
               />
             </div>

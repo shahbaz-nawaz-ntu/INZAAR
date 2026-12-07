@@ -141,7 +141,8 @@ function VolunteerFormInner() {
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+    const nextValue = name === "email" ? value.toLowerCase() : value;
+    setFormData((prev) => ({ ...prev, [name]: nextValue }));
     if (errorMessage) setErrorMessage("");
   };
 
