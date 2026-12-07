@@ -76,7 +76,7 @@ const Nav = () => {
           return (
             <li
               key={item.key}
-              className={`with-megamenu has-menu-child-item position-static ${
+              className={`position-static ${
                 isSelected ? "active" : ""
               }`}
             >
