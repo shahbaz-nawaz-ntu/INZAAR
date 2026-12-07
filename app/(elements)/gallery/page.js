@@ -1,7 +1,7 @@
 import GalleryPage from "./(gallery)";
 
 export const metadata = {
-  title: "Gallery - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

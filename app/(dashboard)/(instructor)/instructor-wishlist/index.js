@@ -3,7 +3,7 @@ import WishlistPage from "@/components/pages/WishlistPage";
 
 export const metadata = {
   title:
-    "Instructor Wishlist Course - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

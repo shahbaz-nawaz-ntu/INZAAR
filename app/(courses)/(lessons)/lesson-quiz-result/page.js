@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import LessonQuizResultLayout from "./(quiz-result)";
 
 export const metadata = {
-  title: "Lesson Quiz Result - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

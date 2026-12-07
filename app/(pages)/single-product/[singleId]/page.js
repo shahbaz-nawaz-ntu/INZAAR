@@ -1,7 +1,7 @@
 import SingleProductPage from "../index";
 
 export const metadata = {
-  title: "Single Product - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

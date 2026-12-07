@@ -1,7 +1,7 @@
 import HeaderStylePage from "./(header-style)";
 
 export const metadata = {
-  title: "Header Style - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

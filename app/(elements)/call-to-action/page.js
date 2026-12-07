@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import CallToActionPage from "./(call-to-action)";
 
 export const metadata = {
-  title: "Call To Action - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -1,7 +1,7 @@
 import CartPageLayout from "./(cart)";
 
 export const metadata = {
-  title: "Cart - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

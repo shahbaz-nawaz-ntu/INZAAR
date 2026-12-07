@@ -3,7 +3,7 @@ import BlogGridPage from "./(blog-grid)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Blog Grid - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

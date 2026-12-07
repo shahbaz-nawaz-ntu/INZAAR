@@ -1,7 +1,7 @@
 import MaintenancePage from "./(maintenance)";
 
 export const metadata = {
-  title: "Maintenance - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

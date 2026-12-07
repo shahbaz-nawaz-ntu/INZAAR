@@ -3,7 +3,7 @@ import MarketplacePage from "./(marketplace)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Marketplace - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -3,7 +3,7 @@ import AssignmentsPage from "@/components/pages/AssignmentsPage";
 
 export const metadata = {
   title:
-    "Instructor Assignments - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

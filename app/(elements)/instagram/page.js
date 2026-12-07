@@ -1,7 +1,7 @@
 import InstagramPage from "./(instagram)";
 
 export const metadata = {
-  title: "Instagram - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 const InstagramLayout = () => {

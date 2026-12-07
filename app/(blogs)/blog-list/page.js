@@ -3,7 +3,7 @@ import BlogListPage from "./(blog-list)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Blog List - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

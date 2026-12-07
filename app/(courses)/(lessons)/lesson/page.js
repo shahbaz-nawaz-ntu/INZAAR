@@ -3,7 +3,7 @@ import LessonPage from "./(lesson)";
 
 export const metadata = {
   title:
-    "Questions Below Each Other - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

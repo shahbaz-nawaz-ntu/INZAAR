@@ -3,7 +3,7 @@ import { getAllPostsMeta } from "@/mdx";
 import BlogWithSidebarPage from "./(blog-sidebar)";
 
 export const metadata = {
-  title: "Blog With Sidebar- Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

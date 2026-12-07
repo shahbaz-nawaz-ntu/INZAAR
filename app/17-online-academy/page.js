@@ -3,7 +3,7 @@ import OnlineAcademyPage from "./(online-academy)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Online Academy - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

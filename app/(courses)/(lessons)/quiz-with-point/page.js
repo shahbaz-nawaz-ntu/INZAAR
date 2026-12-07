@@ -3,7 +3,7 @@ import QuizWithPoinLayout from "./(point)";
 
 export const metadata = {
   title:
-    "Quiz with individual point - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -1,7 +1,7 @@
 import CheckoutPage from "./(checkout)";
 
 export const metadata = {
-  title: "Checkout - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 
