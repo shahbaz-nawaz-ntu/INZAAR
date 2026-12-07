@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import SingleQuestionLayout from "./(single)";
 
 export const metadata = {
-  title: "Single Question - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

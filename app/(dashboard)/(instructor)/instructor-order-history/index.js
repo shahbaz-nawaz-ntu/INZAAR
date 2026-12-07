@@ -3,7 +3,7 @@ import OrderHistoryPage from "@/components/pages/OrderHistoryPage";
 
 export const metadata = {
   title:
-    "Instructor Order History - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -3,7 +3,7 @@ import { getAllPostsMeta } from "@/mdx";
 import MultilingualPage from "./(multilingual)";
 
 export const metadata = {
-  title: "Multilingual - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

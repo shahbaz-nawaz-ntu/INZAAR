@@ -3,7 +3,7 @@ import QuizWithTimeLayout from "./(timer)";
 
 export const metadata = {
   title:
-    "Quiz With Custom Timer - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

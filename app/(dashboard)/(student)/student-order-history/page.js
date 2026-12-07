@@ -3,7 +3,7 @@ import StudentStory from "./(order-history)";
 
 export const metadata = {
   title:
-    "Student Order History Attempts Course - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

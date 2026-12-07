@@ -1,8 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
+import { useAppContext } from "@/context/Context";
 
 const Overview = ({ checkMatchCourses }) => {
+  const { isLightTheme } = useAppContext();
   const [isExpanded, setIsExpanded] = useState(false);
   const title = checkMatchCourses?.title || "Course Overview";
   const desc = checkMatchCourses?.desc || checkMatchCourses?.description || "";
@@ -16,17 +18,17 @@ const Overview = ({ checkMatchCourses }) => {
       id="overview"
       style={{
         borderRadius: "14px",
-        background: "#ffffff",
+        background: isLightTheme ? "#ffffff" : "var(--color-bodyest)",
         padding: "30px",
-        border: "1px solid #eef2f6",
-        boxShadow: "0 4px 20px rgba(0,0,0,0.04)",
+        border: isLightTheme ? "1px solid #eef2f6" : "1px solid var(--dark-color-border)",
+        boxShadow: isLightTheme ? "0 4px 20px rgba(0,0,0,0.04)" : "var(--dark-shadow-3)",
       }}
     >
       <div className="rbt-course-feature-inner">
         <div className="section-title mb--20">
           <h4
             className="rbt-title-style-3"
-            style={{ fontSize: "20px", fontWeight: "700", color: "#1e293b" }}
+            style={{ fontSize: "20px", fontWeight: "700", color: isLightTheme ? "#1e293b" : "#ffffff" }}
           >
             {title}
           </h4>
@@ -37,7 +39,7 @@ const Overview = ({ checkMatchCourses }) => {
             style={{
               fontSize: "15px",
               lineHeight: "1.75",
-              color: "#475569",
+              color: isLightTheme ? "#475569" : "var(--color-white-dark)",
               margin: 0,
               whiteSpace: "pre-line",
               ...(isLong && !isExpanded
@@ -61,7 +63,7 @@ const Overview = ({ checkMatchCourses }) => {
                 style={{
                   border: "none",
                   background: "transparent",
-                  color: "#9333ea",
+                  color: isLightTheme ? "#9333ea" : "#c084fc",
                   fontWeight: "700",
                   fontSize: "14px",
                   cursor: "pointer",
@@ -88,11 +90,11 @@ const Overview = ({ checkMatchCourses }) => {
         {overviewList && overviewList.length > 0 && (
           <div
             className="rbt-course-feature-box mt--30 pt--20"
-            style={{ borderTop: "1px solid #f1f5f9" }}
+            style={{ borderTop: isLightTheme ? "1px solid #f1f5f9" : "1px solid var(--dark-color-border)" }}
           >
             <h5
               className="rbt-title-style-3 mb--15"
-              style={{ fontSize: "16px", fontWeight: "700", color: "#1e293b" }}
+              style={{ fontSize: "16px", fontWeight: "700", color: isLightTheme ? "#1e293b" : "#ffffff" }}
             >
               What You Will Learn
             </h5>
@@ -103,12 +105,12 @@ const Overview = ({ checkMatchCourses }) => {
                   style={{
                     marginBottom: "10px",
                     fontSize: "14px",
-                    color: "#475569",
+                    color: isLightTheme ? "#475569" : "var(--color-white-dark)",
                   }}
                 >
                   <i
                     className="feather-check"
-                    style={{ color: "#9333ea", fontWeight: "bold" }}
+                    style={{ color: isLightTheme ? "#9333ea" : "#c084fc", fontWeight: "bold" }}
                   ></i>
                   {typeof item === "string" ? item : item.listItem}
                 </li>

@@ -2,7 +2,7 @@ import BackToTop from "../backToTop";
 import HomeTechnologyPage from "./(home-technology)";
 
 export const metadata = {
-  title: "Home Technology - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

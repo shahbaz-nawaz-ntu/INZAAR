@@ -1,7 +1,7 @@
 import ContactPage from "./(contact)";
 
 export const metadata = {
-  title: "Contact - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import PaginationQuizLayout from "./(pagination)";
 
 export const metadata = {
-  title: "Pagination Quiz - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

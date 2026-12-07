@@ -3,7 +3,7 @@ import QuizAttemptsPage from "@/components/pages/QuizAttemptsPage";
 
 export const metadata = {
   title:
-    "Instructor Quiz Attempts Course - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

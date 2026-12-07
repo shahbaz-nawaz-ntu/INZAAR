@@ -3,7 +3,7 @@ import LanguageAcademyPage from "./(language-academy)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Language Academy - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

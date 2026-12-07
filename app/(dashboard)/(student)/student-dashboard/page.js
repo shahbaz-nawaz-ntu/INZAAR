@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import StudentDashboard from "./(dashboard)";
 
 export const metadata = {
-  title: "Student Dashboard - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

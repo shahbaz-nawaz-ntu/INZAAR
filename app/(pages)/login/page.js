@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import LoginPage from "./(login)";
 
 export const metadata = {
-  title: "Login & Register - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

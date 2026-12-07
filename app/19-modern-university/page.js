@@ -3,7 +3,7 @@ import ModernUniversityPage from "./(modern-university)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Modern University - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

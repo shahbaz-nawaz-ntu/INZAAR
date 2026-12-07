@@ -3,7 +3,7 @@ import ClassicLmsPage from "./(classic-lms)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Home Classic Lms - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

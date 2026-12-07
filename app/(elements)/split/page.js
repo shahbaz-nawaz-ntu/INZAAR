@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import SplitPage from "./(split)";
 
 export const metadata = {
-  title: "Split - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

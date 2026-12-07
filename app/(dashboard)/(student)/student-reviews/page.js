@@ -3,7 +3,7 @@ import StudentReviews from "./(reviews)";
 
 export const metadata = {
   title:
-    "Student Reviews Course - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

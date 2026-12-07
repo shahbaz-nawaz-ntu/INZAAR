@@ -1,7 +1,7 @@
 import PricingPage from "./(pricing)";
 
 export const metadata = {
-  title: "Pricing - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

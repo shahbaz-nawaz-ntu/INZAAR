@@ -3,7 +3,7 @@ import PersonalCoursesPage from "./(personal-courses)";
 
 export const metadata = {
   title:
-    "Student Personal Courses History Attempts Course - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

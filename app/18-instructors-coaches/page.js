@@ -3,7 +3,7 @@ import InstructorsCoachesPage from "./(instructors-coaches)";
 import { getAllPostsMeta } from "@/mdx";
 
 export const metadata = {
-  title: "Instructors & Coaches - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

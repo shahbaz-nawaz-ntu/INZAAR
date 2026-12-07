@@ -1,7 +1,7 @@
 import ShopPage from "./(shop)";
 
 export const metadata = {
-  title: "Shop - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

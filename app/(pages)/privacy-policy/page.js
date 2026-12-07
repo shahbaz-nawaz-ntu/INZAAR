@@ -1,7 +1,7 @@
 import PrivacyPolicyPage from "./(privacy-policy)";
 
 export const metadata = {
-  title: "Privacy Policy - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

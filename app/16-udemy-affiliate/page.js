@@ -2,7 +2,7 @@ import BackToTop from "../backToTop";
 import UdemyAffiliatePage from "./(udemy-affiliate)";
 
 export const metadata = {
-  title: "Udemy Affiliate - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

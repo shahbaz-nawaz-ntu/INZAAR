@@ -1,7 +1,11 @@
+"use client";
+
 import Image from "next/image";
 import React from "react";
+import { useAppContext } from "@/context/Context";
 
 const Instructor = ({ checkMatchCourses }) => {
+  const { isLightTheme } = useAppContext();
   const teacherList =
     checkMatchCourses?.body ||
     (checkMatchCourses?.name ? [checkMatchCourses] : []);
@@ -50,7 +54,7 @@ const Instructor = ({ checkMatchCourses }) => {
                 <h5
                   className="title mb-1"
                   style={{
-                    color: "#1e293b",
+                    color: isLightTheme ? "#1e293b" : "#ffffff",
                     fontWeight: "700",
                     fontSize: "22px",
                   }}

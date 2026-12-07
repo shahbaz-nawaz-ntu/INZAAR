@@ -3,7 +3,7 @@ import CourseFilteTwoOpen from "./index";
 
 export const metadata = {
   title:
-    "Course Filter Two Open - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 const CourseFilteTwoOpenLayout = () => {

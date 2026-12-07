@@ -2,7 +2,7 @@ import BackToTop from "../backToTop";
 import InstructorPortfolioPage from "./(instructor-portfolio)";
 
 export const metadata = {
-  title: "Instructor Portfolio - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

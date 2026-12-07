@@ -4,7 +4,7 @@ import HealthInstitutePage from "./(health-wellness-institute)";
 
 export const metadata = {
   title:
-    "Health & Wellness Institute - Online Courses & Education NEXTJS14 Template",
+    "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

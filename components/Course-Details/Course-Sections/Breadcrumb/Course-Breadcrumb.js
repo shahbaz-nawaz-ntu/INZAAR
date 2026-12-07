@@ -46,10 +46,6 @@ const CourseBreadcrumb = ({ getMatchCourse }) => {
                 {getMatchCourse.ratingNumber}
               </a>
             </div>
-
-            <div className="feature-sin total-student">
-              <span> {getMatchCourse.studentNumber} students</span>
-            </div>
           </div>
 
           <div className="rbt-author-meta mb--20">
@@ -66,19 +62,15 @@ const CourseBreadcrumb = ({ getMatchCourse }) => {
               )}
             </div>
             <div className="rbt-author-info">
-              By
-              <span className="px-1 fw-bold text-white">
+              By{" "}
+              <span className="px-1 fw-bold text-dark">
                 {getMatchCourse.userName}
-              </span>
-              In <span className="text-white-50">{getMatchCourse.userCategory}</span>
+              </span>{" "}
+              In <span className="text-muted">{getMatchCourse.userCategory}</span>
             </div>
           </div>
 
           <ul className="rbt-meta">
-            <li>
-              <i className="feather-calendar"></i>Last updated
-              {getMatchCourse.date}
-            </li>
             <li>
               <i className="feather-globe"></i>
               {getMatchCourse.language}

@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import AdvanceTabPage from "./(advance-tab)";
 
 export const metadata = {
-  title: "Advance Tab - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

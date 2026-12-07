@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import axios from "axios";
+import { useAppContext } from "@/context/Context";
 
 const StarIcon = ({ filled = true, size = 15 }) => (
   <svg
@@ -71,6 +72,7 @@ const defaultCourseReviews = [
 ];
 
 const Review = ({ courseId: propCourseId, initialStats = null }) => {
+  const { isLightTheme } = useAppContext();
   const params = useParams();
   const activeCourseId = propCourseId || params?.courseId;
 
@@ -203,7 +205,7 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
         {/* BOTTOM: Student reviews list */}
         <div
           className="rbt-review-list-wrapper mt--40 pt--30"
-          style={{ borderTop: "1px solid #f1f5f9" }}
+          style={{ borderTop: isLightTheme ? "1px solid #f1f5f9" : "1px solid var(--dark-color-border)" }}
         >
           <div className="d-flex align-items-center justify-content-between mb-4 flex-wrap gap-2">
             <h5 className="rbt-title-style-3 mb-0" style={{ fontSize: "19px", fontWeight: "700" }}>
@@ -236,10 +238,10 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                     key={rev._id}
                     className="rbt-course-review p-4 mb-3"
                     style={{
-                      backgroundColor: "#ffffff",
+                      backgroundColor: isLightTheme ? "#ffffff" : "var(--color-darker)",
                       borderRadius: "12px",
-                      border: "1px solid #f1f5f9",
-                      boxShadow: "0 2px 10px rgba(0,0,0,0.02)",
+                      border: isLightTheme ? "1px solid #f1f5f9" : "1px solid var(--dark-color-border)",
+                      boxShadow: isLightTheme ? "0 2px 10px rgba(0,0,0,0.02)" : "0 2px 10px rgba(0,0,0,0.2)",
                     }}
                   >
                     <div className="d-flex align-items-start gap-3">
@@ -251,8 +253,8 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                           borderRadius: "50%",
                           overflow: "hidden",
                           flexShrink: 0,
-                          backgroundColor: "#f3e8ff",
-                          color: "#7e22ce",
+                          backgroundColor: isLightTheme ? "#f3e8ff" : "rgba(168, 85, 247, 0.2)",
+                          color: isLightTheme ? "#7e22ce" : "#e9d5ff",
                           display: "flex",
                           alignItems: "center",
                           justifyContent: "center",
@@ -282,7 +284,7 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                               style={{
                                 fontSize: "15px",
                                 fontWeight: "700",
-                                color: "#0f172a",
+                                color: isLightTheme ? "#0f172a" : "#ffffff",
                               }}
                             >
                               {rev.studentName}
@@ -292,8 +294,8 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                                 <span
                                   style={{
                                     fontSize: "11px",
-                                    color: "#0369a1",
-                                    backgroundColor: "#e0f2fe",
+                                    color: isLightTheme ? "#0369a1" : "#7dd3fc",
+                                    backgroundColor: isLightTheme ? "#e0f2fe" : "rgba(56, 189, 248, 0.15)",
                                     padding: "2px 8px",
                                     borderRadius: "4px",
                                     fontWeight: "600",
@@ -322,7 +324,7 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                           style={{
                             fontSize: "13.5px",
                             lineHeight: "1.6",
-                            color: "#475569",
+                            color: isLightTheme ? "#475569" : "var(--color-white-dark)",
                             marginTop: "8px",
                             marginBottom: 0,
                             whiteSpace: "pre-line",
@@ -342,10 +344,10 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                     type="button"
                     onClick={() => setVisibleCount((prev) => prev + 3)}
                     style={{
-                      background: "#ffffff",
-                      border: "1px solid #e2e8f0",
+                      background: isLightTheme ? "#ffffff" : "var(--color-darker)",
+                      border: isLightTheme ? "1px solid #e2e8f0" : "1px solid var(--dark-color-border)",
                       cursor: "pointer",
-                      color: "#9333ea",
+                      color: isLightTheme ? "#9333ea" : "#c084fc",
                       fontWeight: "600",
                       fontSize: "14px",
                       display: "inline-flex",
@@ -364,9 +366,9 @@ const Review = ({ courseId: propCourseId, initialStats = null }) => {
                       e.currentTarget.style.transform = "translateY(-1px)";
                     }}
                     onMouseLeave={(e) => {
-                      e.currentTarget.style.color = "#9333ea";
-                      e.currentTarget.style.background = "#ffffff";
-                      e.currentTarget.style.borderColor = "#e2e8f0";
+                      e.currentTarget.style.color = isLightTheme ? "#9333ea" : "#c084fc";
+                      e.currentTarget.style.background = isLightTheme ? "#ffffff" : "var(--color-darker)";
+                      e.currentTarget.style.borderColor = isLightTheme ? "#e2e8f0" : "var(--dark-color-border)";
                       e.currentTarget.style.boxShadow = "0 2px 8px rgba(0, 0, 0, 0.04)";
                       e.currentTarget.style.transform = "translateY(0)";
                     }}

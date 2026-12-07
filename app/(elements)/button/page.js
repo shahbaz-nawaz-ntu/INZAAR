@@ -1,7 +1,7 @@
 import ButtonPage from "./(button)";
 
 export const metadata = {
-  title: "Button - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

@@ -3,7 +3,7 @@ import { getAllPostsMeta } from "@/mdx";
 import CoachingPage from "./(coaching)";
 
 export const metadata = {
-  title: "Coaching - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 

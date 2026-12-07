@@ -2,7 +2,7 @@ import BackToTop from "@/app/backToTop";
 import CardPage from "./(card)";
 
 export const metadata = {
-  title: "Card - Online Courses & Education NEXTJS14 Template",
+  title: "Inzaar Educational System",
   description: "Online Courses & Education NEXTJS14 Template",
 };
 
